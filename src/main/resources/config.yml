@@ -1,0 +1,35 @@
+# =====================================================================
+#  CmdConflictDetector — configuration
+# =====================================================================
+
+# Run a full scan as soon as the server finishes loading.
+scan-on-startup: true
+
+# Second, delayed scan (seconds after ServerLoadEvent) to catch plugins
+# that register commands late or via injection. 0 = disabled.
+delayed-rescan-seconds: 10
+
+# Print WARN/ERROR conflicts to the server console after every scan.
+warn-in-console-on-conflicts: true
+
+# Report plugin-over-vanilla/Bukkit command overrides. Often intentional,
+# but they should be documented.
+include-vanilla-overrides: true
+# Severity used for VANILLA_OVERRIDE findings: INFO or WARN.
+vanilla-override-severity: INFO
+
+# Output formats written to plugins/CmdConflictDetector/reports/.
+# Available: md, json, csv
+formats: [md, json, csv]
+
+# Commands/aliases never reported as conflicts (case-insensitive).
+ignored-commands: []
+#  - "help"
+
+# Overrides considered legitimate. Two forms:
+#   - "home=essentials"            # (command/alias, winner)
+#   - "EssentialsX>LuckPerms"      # (loser>winner): A shadowed by B is fine
+allowed-overrides: []
+
+# Rows per page for the in-game table (/cmdconflicts list).
+table-page-size: 8

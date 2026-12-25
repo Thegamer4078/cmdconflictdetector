@@ -1,0 +1,19 @@
+name: CmdConflictDetector
+version: 1.0.0
+main: net.cmdconflictdetector.plugin.CmdConflictDetectorPlugin
+api-version: '1.21'
+authors: [CmdConflictDetector contributors]
+description: Detects command and alias conflicts between plugins - who shadows what, with Markdown/JSON/CSV reports and diffs.
+softdepend: []
+
+commands:
+  cmdconflicts:
+    description: CmdConflictDetector admin command
+    usage: /cmdconflicts <scan|list|check|diff|export|reload>
+    permission: cmdconflictdetector.admin
+    aliases: [cmdconf]
+
+permissions:
+  cmdconflictdetector.admin:
+    description: Allows /cmdconflicts management commands
+    default: op

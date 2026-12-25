@@ -1,0 +1,23 @@
+# --- Java / Maven ---
+target/
+*.class
+*.jar
+.mvn/
+mvnw
+
+# --- IDE ---
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# --- Runtime artifacts ---
+dev-server/
+logs/
+*.report
+
+# --- OS ---
+.DS_Store
+Thumbs.db
